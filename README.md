@@ -10,7 +10,7 @@ I build AI and backend systems in Bangalore. I'm in the final year of my B.E. in
 
 **[Paaludar](https://paaludar.online)** lets members of women's self-help groups report production and vote on payouts over an ordinary phone call in Kannada or Hindi. We kept pricing and payout calculations in deterministic code. The [prototype](https://github.com/Essential-Engineers/paaludar) uses simulated orders and payments.
 
-**[Multilingual Qwen](https://github.com/dipankarchettri/multilingual-if-qwen3.5-4b)** explores how well a 4B model follows instructions in 29 languages. After fine-tuning, the share of prompts where the model followed every instruction rose from 62.5% to 68.4% overall and from 36.8% to 54.5% in Swahili. [Model](https://huggingface.co/dadodido/Qwen3.5-4B-MIF-LoRA) · [Dataset](https://huggingface.co/datasets/dadodido/mif-verified-multilingual)
+**[Multilingual Qwen](https://github.com/dipankarchettri/multilingual-if-qwen3.5-4b)** — I fine-tuned Qwen3.5-4B on 12 languages and evaluated it across 29 on Marco-Bench-MIF. The share of prompts where the model followed every instruction rose from 62.5% to 68.4% overall and from 68.4% to 72.7% across the 17 languages excluded from fine-tuning. [Model](https://huggingface.co/dadodido/Qwen3.5-4B-MIF-LoRA) · [Dataset](https://huggingface.co/datasets/dadodido/mif-verified-multilingual)
 
 ## Quantum computing
 
