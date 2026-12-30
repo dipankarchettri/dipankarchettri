@@ -6,7 +6,7 @@ I build AI and backend systems in Bangalore. I'm in the final year of my B.E. in
 
 ## What I've been working on
 
-**[KernelWitness](https://github.com/Essential-Engineers/kernelwitness)** started with a question I care about. How do you know a generated GPU kernel is actually doing the work you timed? On our [regression suite](https://github.com/Essential-Engineers/kernelwitness/blob/main/docs/results.md), KernelWitness rejected all 67 faulty kernels and accepted all 29 valid ones. A simpler check missed 47 faulty kernels.
+**[KernelWitness](https://github.com/Essential-Engineers/kernelwitness)** checks AI-generated Triton kernels for correctness and speed. I designed the audit and added a static code policy that checks the source before execution. On our [96-kernel regression set](https://github.com/Essential-Engineers/kernelwitness/blob/main/docs/results.md), runtime tests alone accepted 21 of 67 faulty kernels. With the policy enabled, v4.4 rejected all 67 and accepted all 29 valid kernels.
 
 **[Paaludar](https://paaludar.online)** lets members of women's self-help groups report production and vote on payouts over an ordinary phone call in Kannada or Hindi. We kept pricing and payout calculations in deterministic code. The [prototype](https://github.com/Essential-Engineers/paaludar) uses simulated orders and payments.
 
