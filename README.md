@@ -1,16 +1,25 @@
-## Hi there 👋
+# Dipankar Chettri
 
-<!--
-**dipankarchettri/dipankarchettri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI and backend systems in Bangalore. I'm in the final year of my B.E. in AI and Data Science at Shridevi Institute of Engineering and Technology. I lead [Essential Engineers](https://github.com/Essential-Engineers) and contribute to [QuTiP](https://github.com/qutip/qutip/pulls?q=is%3Apr+is%3Amerged+author%3Adipankarchettri).
 
-Here are some ideas to get you started:
+[Portfolio](https://dipankarchettri.github.io/) · [Résumé](https://dipankarchettri.github.io/Dipankar_Chettri_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dipankarchettri/) · [Email](mailto:dipankarchettri12345@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've been working on
+
+**[KernelWitness](https://github.com/Essential-Engineers/kernelwitness)** started with a question I care about. How do you know a generated GPU kernel is actually doing the work you timed? On our [regression suite](https://github.com/Essential-Engineers/kernelwitness/blob/main/docs/results.md), KernelWitness rejected all 67 faulty kernels and accepted all 29 valid ones. A simpler check missed 47 faulty kernels.
+
+**[Paaludar](https://paaludar.online)** lets members of women's self-help groups report production and vote on payouts over an ordinary phone call in Kannada or Hindi. We kept pricing and payout calculations in deterministic code. The [prototype](https://github.com/Essential-Engineers/paaludar) uses simulated orders and payments.
+
+**[Multilingual Qwen](https://github.com/dipankarchettri/multilingual-if-qwen3.5-4b)** explores how well a 4B model follows instructions in 29 languages. After fine-tuning, the share of prompts where the model followed every instruction rose from 62.5% to 68.4% overall and from 36.8% to 54.5% in Swahili. [Model](https://huggingface.co/dadodido/Qwen3.5-4B-MIF-LoRA) · [Dataset](https://huggingface.co/datasets/dadodido/mif-verified-multilingual)
+
+## Quantum computing
+
+My team won the VTU Qiskit Fall Fest 2026 with [Nirikshak](https://github.com/Essential-Engineers/nirikshak). In tests on IBM quantum processors, it flagged all 77 attacked sessions and raised false alarms in 4 of 75 sessions without an attack.
+
+My eight merged QuTiP pull requests include fixes for a [stochastic solver crash](https://github.com/qutip/qutip/pull/3096) and a [mismatched test seed](https://github.com/qutip/qutip/pull/3099), plus [HEOM solver documentation](https://github.com/qutip/qutip/pull/3105).
+
+## Research
+
+For [my dissertation](https://github.com/dipankarchettri/ECD-TSP), I'm studying how to route electric delivery vans and schedule charging when plans change during the day. I also work on [Kannada book OCR](https://dipankarchettri.github.io/#kannada-ocr) with Kannada Ganaka Parishat to prepare training text from scanned books.
+
+I'm open to internships, full-time engineering roles and research collaborations. [Get in touch](mailto:dipankarchettri12345@gmail.com).
