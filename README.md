@@ -20,6 +20,6 @@ My eight merged QuTiP pull requests include fixes for a [stochastic solver crash
 
 ## Research
 
-For [my dissertation](https://github.com/dipankarchettri/ECD-TSP), I'm studying how to route electric delivery vans and schedule charging when plans change during the day. I also work on [Kannada book OCR](https://dipankarchettri.github.io/#kannada-ocr) with Kannada Ganaka Parishat to prepare training text from scanned books.
+Building on [my dissertation](https://github.com/dipankarchettri/ECD-TSP), I developed a system for routing electric delivery vans and scheduling charging. In a 100-customer Bengaluru simulation, re-planning the affected van and its two nearest neighbours reduced mean costs by 1.3% compared with direct repair. Whole-fleet re-planning achieved similar savings with a larger search budget. [Benchmark results](https://github.com/dipankarchettri/ECD-TSP/blob/main/docs/10_results.md) I also work on [Kannada book OCR](https://dipankarchettri.github.io/#kannada-ocr) with Kannada Ganaka Parishat to prepare training text from scanned books.
 
 I'm open to internships, full-time engineering roles and research collaborations. [Get in touch](mailto:dipankarchettri12345@gmail.com).
